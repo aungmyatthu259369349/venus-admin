@@ -1,0 +1,48 @@
+---
+description: 影楼后台三语国际化规范（中/英/缅），新增或修改 UI 文案时必须同步更新
+globs: studio-admin/**/*
+alwaysApply: false
+---
+
+# 三语国际化规范 (zh / en / my)
+
+本项目支持 **中文 (zh)**、**英文 (en)**、**缅甸语 (my)** 三种语言。
+
+## 必须遵守
+
+1. **禁止在 UI 组件中硬编码用户可见文案**（中文、英文、缅文都不行）
+2. 所有用户可见文字通过 `useTranslation()` + `t('key')` 获取
+3. 新增文案时，**同时更新三个文件**：
+   - `src/i18n/locales/zh.json`
+   - `src/i18n/locales/en.json`
+   - `src/i18n/locales/my.json`
+4. 三个文件的 **key 结构必须完全一致**，不允许某个语言缺少 key
+5. 导航菜单使用 `labelKey`（见 `config/navigation.ts`），不要写 `label` 字符串
+6. 角色名、权限名、模块名使用 `src/i18n/helpers.ts` 中的辅助函数，不要直接显示数据库中文
+
+## 示例
+
+```tsx
+// ❌ 错误
+<button>新增员工</button>
+
+// ✅ 正确
+const { t } = useTranslation()
+<button>{t('employees.add')}</button>
+```
+
+```json
+// 新增 key 时三个文件都要加
+// zh.json
+"employees": { "add": "新增员工" }
+// en.json
+"employees": { "add": "Add Employee" }
+// my.json
+"employees": { "add": "ဝန်ထမ်း အသစ်" }
+```
+
+## 语言切换
+
+- 组件：`src/components/LanguageSwitcher.tsx`
+- 配置：`src/i18n/index.ts`
+- 用户选择保存在 `localStorage` 键 `studio-admin-lang`
