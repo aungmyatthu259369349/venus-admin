@@ -43,9 +43,11 @@
   "brand": {
     "name": "影楼管理系统",
     "admin": "影楼后台",
-    "tagline": "专业影楼\n后台控制中心",
-    "features": "员工协作 · 预约管理 · 订单跟踪 · 财务统计",
+    "studioName": "Venus Wedding Photo Studio",
+    "tagline": "高级影楼\n后台管理中心",
+    "features": "专业团队协作 · 智能预约管理 · 订单流程追踪 · 精细财务数据",
     "controlCenter": "影楼后台控制中心",
+    "copyright": "© 2026 Venus Wedding Photo Studio",
     "visionName": "VISION STUDIO",
     "visionSub": "视觉影楼管理系统"
   },
@@ -104,6 +106,7 @@
     "loggingIn": "登录中...",
     "employeeLogin": "员工登录",
     "loginHint": "请输入您的账号和密码",
+    "emailPlaceholder": "contact@venusstudio.com",
     "forgotPassword": "忘记密码",
     "forgotPasswordQuestion": "忘记密码？",
     "resetPassword": "重置密码",

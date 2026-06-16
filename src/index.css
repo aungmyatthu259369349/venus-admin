@@ -276,4 +276,127 @@ body {
 .skeleton { @apply animate-pulse rounded-lg bg-slate-100; }
 .spinner-brand { @apply h-6 w-6 animate-spin rounded-full border-2 border-slate-200; border-top-color: var(--accent-500); }
 .auth-panel-left { background: linear-gradient(160deg, var(--sidebar-bg) 0%, color-mix(in srgb, var(--accent-700) 35%, var(--sidebar-bg)) 100%); }
+
+/* ── Premium auth / login shell ── */
+.auth-shell {
+  @apply relative min-h-screen overflow-hidden;
+  background: #0f172a;
+}
+.auth-bg {
+  @apply pointer-events-none fixed inset-0 bg-cover bg-center;
+  background-image: url('/auth-hero.jpg');
+}
+.auth-bg::after {
+  content: '';
+  @apply absolute inset-0;
+  background: linear-gradient(105deg, rgb(15 23 42 / 0.55) 0%, rgb(15 23 42 / 0.35) 45%, rgb(15 23 42 / 0.72) 100%);
+}
+.auth-topbar {
+  @apply relative z-20 flex items-center justify-between px-6 py-5 md:px-10;
+}
+.auth-body {
+  @apply relative z-10 flex min-h-[calc(100vh-4.5rem)];
+}
+.auth-hero {
+  @apply relative w-1/2 flex-col justify-between px-10 pb-10 pt-4 xl:px-14;
+}
+.auth-hero::before {
+  content: '';
+  @apply absolute inset-0;
+  background: linear-gradient(180deg, rgb(15 23 42 / 0.15) 0%, rgb(15 23 42 / 0.55) 100%);
+}
+.auth-hero-content {
+  @apply relative mt-auto max-w-xl;
+}
+.auth-studio-name {
+  @apply mb-4 text-sm font-semibold uppercase tracking-[0.22em] text-blue-300;
+}
+.auth-hero-title {
+  @apply whitespace-pre-line text-4xl font-bold leading-[1.12] tracking-tight text-white xl:text-5xl;
+}
+.auth-hero-features {
+  @apply mt-5 text-base leading-relaxed text-slate-300/95;
+}
+.auth-hero-copy {
+  @apply relative text-sm text-slate-500;
+}
+.auth-panel {
+  @apply relative flex flex-1 flex-col items-center justify-center px-6 py-8 md:px-10;
+  backdrop-filter: blur(18px);
+  background: rgb(15 23 42 / 0.42);
+}
+.auth-panel::before {
+  content: '';
+  @apply absolute inset-0;
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.03), transparent 40%);
+  pointer-events: none;
+}
+.auth-mobile-brand {
+  @apply relative mb-6 flex w-full max-w-md items-center gap-3;
+}
+.auth-glass-card {
+  @apply relative w-full max-w-md rounded-2xl border p-8 shadow-2xl;
+  border-color: rgb(255 255 255 / 0.12);
+  background: rgb(30 41 59 / 0.72);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 24px 64px rgb(0 0 0 / 0.35), inset 0 1px 0 rgb(255 255 255 / 0.06);
+}
+.auth-logo-badge {
+  @apply flex h-10 w-10 items-center justify-center rounded-xl text-white;
+  background: linear-gradient(135deg, rgb(59 130 246 / 0.35), rgb(139 92 246 / 0.35));
+  border: 1px solid rgb(255 255 255 / 0.15);
+  box-shadow: 0 8px 24px rgb(59 130 246 / 0.2);
+}
+.auth-form-head {
+  @apply mb-7 flex items-center gap-3;
+}
+.auth-form-icon {
+  @apply flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-blue-300;
+  background: rgb(59 130 246 / 0.15);
+  border: 1px solid rgb(96 165 250 / 0.25);
+}
+.auth-form-title {
+  @apply text-xl font-bold text-white;
+}
+.auth-form-hint {
+  @apply mt-0.5 text-sm text-slate-400;
+}
+.auth-label {
+  @apply text-sm font-medium text-slate-300;
+}
+.auth-input {
+  @apply mt-2 w-full rounded-xl border px-4 py-3 text-sm text-white outline-none transition-all duration-200 placeholder:text-slate-500;
+  border-color: rgb(255 255 255 / 0.12);
+  background: rgb(15 23 42 / 0.55);
+}
+.auth-input:hover {
+  border-color: rgb(255 255 255 / 0.2);
+  background: rgb(15 23 42 / 0.7);
+}
+.auth-input:focus {
+  border-color: rgb(96 165 250 / 0.65);
+  box-shadow: 0 0 0 4px rgb(59 130 246 / 0.15);
+}
+.auth-link {
+  @apply text-sm font-medium text-blue-300 transition hover:text-blue-200 hover:underline;
+}
+.auth-btn-submit {
+  @apply w-full rounded-xl py-3.5 text-sm font-semibold text-white transition-all duration-200 disabled:opacity-50;
+  background: linear-gradient(90deg, #3b82f6 0%, #6366f1 52%, #8b5cf6 100%);
+  box-shadow: 0 10px 28px rgb(99 102 241 / 0.35);
+}
+.auth-btn-submit:hover:not(:disabled) {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 32px rgb(99 102 241 / 0.42);
+}
+.auth-btn-submit:active:not(:disabled) {
+  transform: translateY(0);
+}
+.auth-alert-error {
+  @apply rounded-xl border px-4 py-3 text-sm;
+  border-color: rgb(248 113 113 / 0.35);
+  background: rgb(127 29 29 / 0.35);
+  color: #fecaca;
+}
 .app-header { @apply sticky top-0 z-30 flex h-14 shrink-0 items-center gap-4 border-b bg-white/85 px-4 shadow-sm backdrop-blur-xl md:px-6; border-color: var(--border-subtle); }

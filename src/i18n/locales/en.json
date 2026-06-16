@@ -43,9 +43,11 @@
   "brand": {
     "name": "Studio Management",
     "admin": "Studio Admin",
-    "tagline": "Professional Studio\nAdmin Control Center",
-    "features": "Staff · Appointments · Orders · Finance",
+    "studioName": "Venus Wedding Photo Studio",
+    "tagline": "Premium Studio\nManagement Hub",
+    "features": "Team collaboration · Smart scheduling · Order tracking · Financial insights",
     "controlCenter": "Studio Admin Control Center",
+    "copyright": "© 2026 Venus Wedding Photo Studio",
     "visionName": "VISION STUDIO",
     "visionSub": "Vision Studio System"
   },
@@ -104,6 +106,7 @@
     "loggingIn": "Signing in...",
     "employeeLogin": "Staff Sign In",
     "loginHint": "Enter your email and password",
+    "emailPlaceholder": "contact@venusstudio.com",
     "forgotPassword": "Forgot Password",
     "forgotPasswordQuestion": "Forgot password?",
     "resetPassword": "Reset Password",

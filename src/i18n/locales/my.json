@@ -43,9 +43,11 @@
   "brand": {
     "name": "ဓာတ်ပုံစတူဒီယို စီမံခန့်ခွဲမှု",
     "admin": "စတူဒီယို အက်မင်",
-    "tagline": "ပရော်ဖက်ရှင်နယ် စတူဒီယို\nအက်မင် ထိန်းချုပ်စင်တာ",
-    "features": "ဝန်ထမ်း · ချိန်းဆိုမှု · အော်ဒါ · ငွေစာရင်း",
+    "studioName": "Venus Wedding Photo Studio",
+    "tagline": "အဆင့်မြင့် စတူဒီယို\nစီမံခန့်ခွဲမှု စင်တာ",
+    "features": "အဖွဲ့လိုက် ပူးပေါင်းဆောင်ရွက်မှု · ဉာဏ်ရည်မြင့် ချိန်းဆိုမှု · အော်ဒါ ခြေရာခံမှု · ငွေကြေး အချက်အလက်",
     "controlCenter": "စတူဒီယို အက်မင် ထိန်းချုပ်စင်တာ",
+    "copyright": "© 2026 Venus Wedding Photo Studio",
     "visionName": "VISION STUDIO",
     "visionSub": "ဗီရှွန် စတူဒီယို စနစ်"
   },
@@ -104,6 +106,7 @@
     "loggingIn": "ဝင်နေသည်...",
     "employeeLogin": "ဝန်ထမ်း ဝင်ရောက်မှု",
     "loginHint": "အီးမေးလ် နှင့် စကားဝှက် ထည့်ပါ",
+    "emailPlaceholder": "contact@venusstudio.com",
     "forgotPassword": "စကားဝှက် မေ့နေပါသလား",
     "forgotPasswordQuestion": "စကားဝှက် မေ့နေပါသလား?",
     "resetPassword": "စကားဝှက် ပြန်သတ်မှတ်ရန်",
